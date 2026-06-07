@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: controlled-autonomy-hitl-java-demo
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
